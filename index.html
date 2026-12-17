@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Home Based Montessori | In-Home Montessori Guidance for Young Children</title>
+<meta name="description" content="Hands-on, in-home Montessori guidance for families with children ages 1–5. Home setup consults, an 8-week readiness program, and small-group home playgroups.">
+<meta property="og:title" content="Home Based Montessori">
+<meta property="og:description" content="Montessori, right where your family lives. In-home guidance for children ages 1–5 and the parents who support them.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#f6f1ea">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%238b7d6f'/%3E%3Cpath d='M12 46V20l20 16 20-16v26' fill='none' stroke='%23f6f1ea' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --cream:#f6f1ea;
+    --sand:#ebe2d6;
+    --stone:#d9cdbd;
+    --taupe:#8b7d6f;
+    --cocoa:#4a3f35;
+    --ink:#2f2822;
+    --sage:#76866b;
+    --white:#fffdf9;
+    --serif:'Cormorant Garamond', 'Cormorant', Georgia, 'Times New Roman', serif;
+    --sans:'Jost', 'Helvetica Neue', Arial, sans-serif;
+    --max:1120px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth;scroll-padding-top:84px}
+  body{font-family:var(--sans);font-weight:300;font-size:17px;line-height:1.7;color:var(--ink);background:var(--cream);-webkit-font-smoothing:antialiased}
+  img{max-width:100%;display:block}
+  a{color:inherit}
+  .wrap{width:min(var(--max),92%);margin-inline:auto}
+  h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.1;color:var(--ink)}
+  h2{font-size:clamp(2rem,4.2vw,3rem);letter-spacing:.01em}
+  h3{font-size:1.65rem}
+  .eyebrow{font-size:.78rem;letter-spacing:.28em;text-transform:uppercase;color:var(--taupe);font-weight:400;margin-bottom:1rem}
+  .lead{font-size:1.15rem;color:var(--cocoa);max-width:640px}
+  .center{text-align:center}
+  .center .lead{margin-inline:auto}
+  section{padding:clamp(64px,9vw,112px) 0}
+
+  /* Header */
+  header.site{position:sticky;top:0;z-index:50;background:rgba(246,241,234,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid rgba(139,125,111,.18)}
+  .bar{display:flex;align-items:center;justify-content:space-between;height:76px}
+  .brand{text-decoration:none;display:flex;flex-direction:column;line-height:1}
+  .brand b{font-family:var(--serif);font-weight:500;font-size:1.55rem;letter-spacing:.14em;text-transform:uppercase}
+  .brand span{font-size:.64rem;letter-spacing:.34em;text-transform:uppercase;color:var(--taupe);margin-top:6px}
+  nav.main{display:flex;align-items:center;gap:2rem}
+  nav.main a{text-decoration:none;font-size:.82rem;letter-spacing:.16em;text-transform:uppercase;font-weight:400;color:var(--cocoa);transition:color .2s}
+  nav.main a:hover{color:var(--sage)}
+  .menu-btn{display:none;background:none;border:0;cursor:pointer;padding:8px;color:var(--ink)}
+  .menu-btn svg{width:26px;height:26px}
+
+  /* Buttons */
+  .btn{display:inline-block;text-decoration:none;font-family:var(--sans);font-size:.8rem;font-weight:400;letter-spacing:.18em;text-transform:uppercase;padding:15px 30px;border:1px solid var(--cocoa);background:var(--cocoa);color:var(--white);transition:all .25s;cursor:pointer}
+  .btn:hover{background:var(--ink);border-color:var(--ink)}
+  .btn.ghost{background:transparent;color:var(--cocoa)}
+  .btn.ghost:hover{background:var(--cocoa);color:var(--white)}
+  .btn.light{background:var(--white);border-color:var(--white);color:var(--ink)}
+  .btn.light:hover{background:transparent;color:var(--white)}
+  .btn.ghost-light{background:transparent;border-color:rgba(255,253,249,.8);color:var(--white)}
+  .btn.ghost-light:hover{background:var(--white);color:var(--ink)}
+  .btn.small{padding:11px 20px;font-size:.72rem}
+
+  /* Hero */
+  .hero{position:relative;min-height:min(86vh,760px);display:flex;align-items:center;color:var(--white);padding:0;
+    background:
+      linear-gradient(180deg,rgba(47,40,34,.30) 0%,rgba(47,40,34,.52) 100%),
+      url('images/hero.jpg') center/cover no-repeat,
+      linear-gradient(135deg,#c9b8a3 0%,#a39382 55%,#7f705f 100%)}
+  .hero .wrap{padding:96px 0 110px;text-align:center}
+  .hero .eyebrow{color:rgba(255,253,249,.9)}
+  .hero h1{color:var(--white);font-size:clamp(2.7rem,7vw,5.2rem);font-weight:500;max-width:880px;margin:0 auto 1.4rem;text-shadow:0 2px 24px rgba(0,0,0,.18)}
+  .hero p{font-size:1.2rem;max-width:620px;margin:0 auto 2.4rem;color:rgba(255,253,249,.94)}
+  .hero .actions{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+
+  /* Band */
+  .band{background:var(--taupe);color:var(--white);padding:34px 0}
+  .band ul{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:20px;text-align:center}
+  .band li{font-size:.8rem;letter-spacing:.24em;text-transform:uppercase;font-weight:400}
+  .band li b{display:block;font-family:var(--serif);font-size:2rem;letter-spacing:.04em;text-transform:none;font-weight:500;line-height:1.2;margin-bottom:2px}
+
+  /* Approach */
+  .approach{background:var(--white)}
+  .pillars{display:grid;grid-template-columns:repeat(4,1fr);gap:34px;margin-top:56px}
+  .pillar{border-top:1px solid var(--stone);padding-top:22px}
+  .pillar .num{font-family:var(--serif);font-size:1.1rem;color:var(--taupe);letter-spacing:.18em}
+  .pillar h3{font-size:1.5rem;margin:10px 0 8px}
+  .pillar p{font-size:.98rem;color:var(--cocoa)}
+
+  /* Services */
+  .services .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:56px}
+  .card{background:var(--white);border:1px solid var(--stone);padding:38px 32px;display:flex;flex-direction:column}
+  .card.featured{border-color:var(--sage);box-shadow:0 18px 40px -26px rgba(74,63,53,.5);position:relative}
+  .tag{font-size:.7rem;letter-spacing:.24em;text-transform:uppercase;color:var(--sage);font-weight:500;margin-bottom:12px}
+  .card .for{font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;color:var(--taupe);margin:6px 0 18px}
+  .card p.desc{color:var(--cocoa);font-size:.98rem;margin-bottom:18px}
+  .card ul{list-style:none;margin-bottom:24px}
+  .card li{position:relative;padding-left:24px;margin-bottom:10px;font-size:.95rem}
+  .card li::before{content:"";position:absolute;left:0;top:.72em;width:10px;height:1px;background:var(--sage);box-shadow:0 0 0 .5px var(--sage)}
+  .card .price{margin-top:auto;border-top:1px solid var(--sand);padding-top:18px;margin-bottom:18px;font-size:.88rem;color:var(--taupe);font-style:italic;font-family:var(--serif);font-size:1.1rem}
+  .note{margin-top:34px;text-align:center;color:var(--cocoa);font-size:.98rem}
+
+  /* How it works */
+  .how{background:var(--sand)}
+  .steps{counter-reset:s;display:grid;grid-template-columns:repeat(4,1fr);gap:30px;margin-top:56px}
+  .step{counter-increment:s;position:relative}
+  .step::before{content:counter(s,decimal-leading-zero);font-family:var(--serif);font-size:3.2rem;color:var(--stone);display:block;line-height:1;margin-bottom:12px;-webkit-text-stroke:1px var(--taupe);color:transparent}
+  .step h3{font-size:1.45rem;margin-bottom:8px}
+  .step p{font-size:.97rem;color:var(--cocoa)}
+
+  /* About */
+  .about .cols{display:grid;grid-template-columns:5fr 6fr;gap:clamp(34px,6vw,80px);align-items:center}
+  .portrait{aspect-ratio:4/5;background:
+      url('images/elisabeth.jpg') center top/cover no-repeat,
+      linear-gradient(160deg,#d9cdbd,#b8a794 60%,#9d8e7d);
+    position:relative}
+  .portrait::after{content:"";position:absolute;inset:14px -14px -14px 14px;border:1px solid var(--taupe);z-index:-1}
+  .about p{margin-bottom:1.1rem;color:var(--cocoa)}
+  .creds{list-style:none;margin:22px 0 28px}
+  .creds li{padding:10px 0;border-bottom:1px solid var(--stone);font-size:.98rem}
+  .creds li:first-child{border-top:1px solid var(--stone)}
+
+  /* FAQ */
+  .faq{background:var(--white)}
+  .faq-list{max-width:780px;margin:48px auto 0}
+  details{border-bottom:1px solid var(--stone);padding:4px 0}
+  summary{list-style:none;cursor:pointer;font-family:var(--serif);font-size:1.4rem;font-weight:500;padding:20px 40px 20px 0;position:relative}
+  summary::-webkit-details-marker{display:none}
+  summary::after{content:"+";position:absolute;right:6px;top:50%;transform:translateY(-52%);font-family:var(--sans);font-weight:200;font-size:1.8rem;color:var(--taupe);transition:transform .25s}
+  details[open] summary::after{content:"–"}
+  details p{padding:0 40px 22px 0;color:var(--cocoa);font-size:1rem}
+
+  /* Contact */
+  .contact{background:linear-gradient(180deg,rgba(47,40,34,.78),rgba(47,40,34,.86)),linear-gradient(135deg,#8b7d6f,#5b4f44);color:var(--white);text-align:center}
+  .contact h2{color:var(--white)}
+  .contact .eyebrow{color:rgba(255,253,249,.8)}
+  .contact .lead{color:rgba(255,253,249,.92);margin:18px auto 34px}
+  .contact .mail{display:block;margin-top:26px;font-family:var(--serif);font-size:1.6rem;color:var(--white);text-decoration:none;border-bottom:1px solid rgba(255,253,249,.4);width:max-content;margin-inline:auto}
+
+  footer{background:var(--ink);color:rgba(255,253,249,.7);padding:44px 0;font-size:.82rem;letter-spacing:.04em}
+  footer .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;align-items:flex-start}
+  footer b{font-family:var(--serif);font-weight:500;letter-spacing:.14em;text-transform:uppercase;font-size:1.2rem;color:var(--white);display:block;margin-bottom:6px}
+  footer p{max-width:520px}
+  footer a{color:var(--white)}
+
+  /* Reveal */
+  .reveal{opacity:0;transform:translateY(14px);transition:opacity .7s ease,transform .7s ease}
+  .reveal.in{opacity:1;transform:none}
+  @media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+
+  /* Responsive */
+  @media (max-width:960px){
+    .pillars,.steps{grid-template-columns:repeat(2,1fr)}
+    .services .grid{grid-template-columns:1fr;max-width:560px;margin-inline:auto}
+    .about .cols{grid-template-columns:1fr}
+    .portrait{max-width:420px;margin-inline:auto;width:100%}
+    .portrait::after{inset:12px -10px -12px 10px}
+  }
+  @media (max-width:760px){
+    .menu-btn{display:block}
+    nav.main{position:absolute;top:76px;left:0;right:0;background:var(--cream);flex-direction:column;align-items:stretch;gap:0;padding:8px 6% 22px;border-bottom:1px solid var(--stone);display:none}
+    nav.main.open{display:flex}
+    nav.main a{padding:15px 0;border-bottom:1px solid var(--sand)}
+    nav.main .btn{margin-top:16px;text-align:center;border-bottom:1px solid var(--cocoa)}
+    .band ul{grid-template-columns:1fr;gap:18px}
+    .pillars,.steps{grid-template-columns:1fr}
+    body{font-size:16px}
+  }
+</style>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap bar">
+    <a class="brand" href="#top" aria-label="Home Based Montessori, home">
+      <b>Home Based Montessori</b>
+      <span>Montessori at home</span>
+    </a>
+    <button class="menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="nav">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M3 7h18M3 12h18M3 17h18"/></svg>
+    </button>
+    <nav class="main" id="nav">
+      <a href="#approach">Approach</a>
+      <a href="#services">Services</a>
+      <a href="#how">How it works</a>
+      <a href="#about">About</a>
+      <a href="#faq">FAQ</a>
+      <a class="btn small" href="mailto:hello@homebasedmontessori.com?subject=Introductory%20call">Book an introductory call</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-label="Introduction">
+    <div class="wrap">
+      <p class="eyebrow">Montessori at home · Lancaster, PA</p>
+      <h1>Montessori, right where your family lives.</h1>
+      <p>Hands-on, in-home guidance that helps young children grow more capable and focused, and gives parents a few simple routines they can keep going.</p>
+      <div class="actions">
+        <a class="btn light" href="mailto:hello@homebasedmontessori.com?subject=Introductory%20call">Book an introductory call</a>
+        <a class="btn ghost-light" href="#services">See the services</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="band" aria-label="At a glance">
+    <div class="wrap">
+      <ul>
+        <li><b>Ages 1–5</b>Early childhood</li>
+        <li><b>In your home</b>Where your child already lives and plays</li>
+        <li><b>What you already own</b>No big shopping list</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- APPROACH -->
+  <section class="approach" id="approach">
+    <div class="wrap center">
+      <p class="eyebrow">The approach</p>
+      <h2>A calmer home. A more capable child.</h2>
+      <p class="lead">Montessori at home isn't about special furniture or a perfect playroom. It's about a space and a rhythm that let your child do real things for themselves, with you close by.</p>
+      <div class="pillars" style="text-align:left">
+        <div class="pillar reveal"><div class="num">I</div><h3>Observe</h3><p>We start by watching how your child actually uses your home: what draws them in, where they get stuck, and where the day gets bumpy.</p></div>
+        <div class="pillar reveal"><div class="num">II</div><h3>Prepare</h3><p>Small changes to shelves, spaces and storage, using what you have, so your child can reach what they need and put it back.</p></div>
+        <div class="pillar reveal"><div class="num">III</div><h3>Practice</h3><p>Real, child-sized work such as pouring, wiping, dressing and sorting, shown slowly and practiced together until it belongs to your child.</p></div>
+        <div class="pillar reveal"><div class="num">IV</div><h3>Step back</h3><p>Parents learn when to guide and when to let the work happen, so your child builds focus and confidence on their own.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="services" id="services">
+    <div class="wrap">
+      <div class="center">
+        <p class="eyebrow">Services</p>
+        <h2>Three ways to bring Montessori home.</h2>
+        <p class="lead">Every family starts with a conversation. From there, choose the level of support that fits your child and your household.</p>
+      </div>
+      <div class="grid">
+
+        <article class="card featured reveal">
+          <p class="tag">Where most families begin</p>
+          <h3>Home Setup Consult</h3>
+          <p class="for">Ages 1–5</p>
+          <p class="desc">A look at your home through your child's eyes, then practical changes you can make this week.</p>
+          <ul>
+            <li>Two 2-hour home visits</li>
+            <li>A 30-minute follow-up</li>
+            <li>Room-by-room assessment of your home</li>
+            <li>Changes recommended using what you already have</li>
+            <li>Montessori works demonstrated with your child</li>
+            <li>One to three routines left in place for you to carry on</li>
+          </ul>
+          <p class="price">Pricing shared on an introductory call</p>
+          <a class="btn small" href="mailto:hello@homebasedmontessori.com?subject=Home%20Setup%20Consult">Ask about this</a>
+        </article>
+
+        <article class="card reveal">
+          <p class="tag">8 weeks, one-on-one</p>
+          <h3>Montessori Readiness Program</h3>
+          <p class="for">Ages 2½–5</p>
+          <p class="desc">Steady, personal support that builds independence, concentration and routines, and prepares your child for what comes next.</p>
+          <ul>
+            <li>Two 2-hour visits each week for 8 weeks</li>
+            <li>Parent coaching at every visit</li>
+            <li>Independence, focus and daily routines</li>
+            <li>A way to prepare for Montessori school, or to take the place of preschool</li>
+            <li>A handoff summary for your child's next school</li>
+          </ul>
+          <p class="price">Pricing shared on an introductory call</p>
+          <a class="btn small" href="mailto:hello@homebasedmontessori.com?subject=Montessori%20Readiness%20Program">Ask about this</a>
+        </article>
+
+        <article class="card reveal">
+          <p class="tag">Learn alongside friends</p>
+          <h3>Small-Group Home Playgroup</h3>
+          <p class="for">Up to three children</p>
+          <p class="desc">The same approach shared between families, at a lower cost per child.</p>
+          <ul>
+            <li>Weekly for 8 weeks, 2 hours each</li>
+            <li>Up to three children</li>
+            <li>Rotates among the families' homes</li>
+            <li>Parents are on site and learning too</li>
+          </ul>
+          <p class="price">Pricing shared on an introductory call</p>
+          <a class="btn small" href="mailto:hello@homebasedmontessori.com?subject=Small-Group%20Home%20Playgroup">Ask about this</a>
+        </article>
+
+      </div>
+      <p class="note">Not sure which one fits? That's what the introductory call is for.</p>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section class="how" id="how">
+    <div class="wrap">
+      <div class="center">
+        <p class="eyebrow">How it works</p>
+        <h2>Simple from the first hello.</h2>
+      </div>
+      <div class="steps">
+        <div class="step reveal"><h3>Introductory call</h3><p>Tell us about your child, your home and what you'd like to see change. We'll talk through the right starting point.</p></div>
+        <div class="step reveal"><h3>Choose a service</h3><p>Most families begin with the Home Setup Consult. You can add more support later.</p></div>
+        <div class="step reveal"><h3>Visits in your home</h3><p>Elisabeth works with your child and with you, showing as she goes so that you learn alongside your child.</p></div>
+        <div class="step reveal"><h3>Carry it on</h3><p>You're left with routines that fit your family and, if you need one, a summary for your child's next school.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about" id="about">
+    <div class="wrap cols">
+      <div class="portrait" role="img" aria-label="Elisabeth Heidebrecht, founder of Home Based Montessori"></div>
+      <div>
+        <p class="eyebrow">About</p>
+        <h2>Meet Elisabeth.</h2>
+        <p style="margin-top:1.2rem">Elisabeth is the founder of Home Based Montessori. She is a Pennsylvania-certified special education teacher with several years of classroom experience, and she has studied the Montessori method through formal coursework.</p>
+        <p>She started Home Based Montessori for families who want the benefits of Montessori, such as independence, calm and real concentration, but who can't easily find or afford a nearby school, or who want to prepare their child before they begin one.</p>
+        <ul class="creds">
+          <li>Pennsylvania-certified special education teacher</li>
+          <li>Several years of classroom teaching experience</li>
+          <li>Active Pennsylvania clearances, available on request</li>
+        </ul>
+        <a class="btn" href="mailto:hello@homebasedmontessori.com?subject=Introductory%20call">Book an introductory call</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="faq" id="faq">
+    <div class="wrap">
+      <div class="center">
+        <p class="eyebrow">Questions</p>
+        <h2>Good things to ask.</h2>
+      </div>
+      <div class="faq-list">
+        <details>
+          <summary>Is Home Based Montessori a school?</summary>
+          <p>No. It is in-home guidance for families and their young children. Home Based Montessori is not a school and does not award Montessori credentials. Its purpose is to help you bring Montessori principles into daily life, or to prepare your child for a Montessori classroom.</p>
+        </details>
+        <details>
+          <summary>Does my child need to be enrolled in a Montessori school?</summary>
+          <p>Not at all. Some families are preparing for a Montessori school, some are looking for an alternative to preschool, and some simply want a calmer, more independent home. All of those are a good fit.</p>
+        </details>
+        <details>
+          <summary>What ages do you work with?</summary>
+          <p>The Home Setup Consult is designed for children ages 1–5. The Readiness Program is designed for ages 2½–5.</p>
+        </details>
+        <details>
+          <summary>Do I have to buy special materials?</summary>
+          <p>No. Recommendations start with what you already have: baskets, trays, small pitchers, cloths and the like. If something would genuinely help, we'll tell you what and why before you spend anything.</p>
+        </details>
+        <details>
+          <summary>Do parents take part?</summary>
+          <p>Yes, and that is a big part of why it works. Parents are present during visits and are coached along the way, so the routines continue after the visits end.</p>
+        </details>
+        <details>
+          <summary>Where do you work?</summary>
+          <p>Visits take place in your home. Home Based Montessori is based in Lancaster, PA. Reach out to ask whether your location is a fit.</p>
+        </details>
+        <details>
+          <summary>Can I see Elisabeth's clearances?</summary>
+          <p>Of course. Her Pennsylvania clearances are active and available on request.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <div class="wrap">
+      <p class="eyebrow">Get in touch</p>
+      <h2>Let's talk about your family.</h2>
+      <p class="lead">Send a short note about your child and what you're hoping for, and we'll set up an introductory call.</p>
+      <a class="btn light" href="mailto:hello@homebasedmontessori.com?subject=Introductory%20call&amp;body=Hi%20Elisabeth%2C%0A%0AI%27d%20like%20to%20set%20up%20an%20introductory%20call.%0A%0AChild%27s%20age(s)%3A%0AWhat%20I%27m%20hoping%20for%3A%0ABest%20way%20to%20reach%20me%3A%0A">Book an introductory call</a>
+      <a class="mail" href="mailto:hello@homebasedmontessori.com">hello@homebasedmontessori.com</a>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <b>Home Based Montessori</b>
+      <p>In-home Montessori guidance for young children and their families. Lancaster, PA.</p>
+    </div>
+    <p style="text-align:right">&copy; 2026 Home Based Montessori. All rights reserved.<br>Home Based Montessori is not a school and does not grant Montessori credentials.<br><a href="mailto:hello@homebasedmontessori.com">hello@homebasedmontessori.com</a></p>
+  </div>
+</footer>
+
+<script>
+  (function(){
+    var btn=document.querySelector('.menu-btn'), nav=document.getElementById('nav');
+    btn.addEventListener('click',function(){
+      var open=nav.classList.toggle('open');
+      btn.setAttribute('aria-expanded',open);
+    });
+    nav.addEventListener('click',function(e){ if(e.target.tagName==='A'){nav.classList.remove('open');btn.setAttribute('aria-expanded','false');} });
+    var els=document.querySelectorAll('.reveal');
+    if('IntersectionObserver' in window){
+      var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}})},{threshold:.12});
+      els.forEach(function(el){io.observe(el)});
+    } else { els.forEach(function(el){el.classList.add('in')}); }
+  })();
+</script>
+</body>
+</html>
