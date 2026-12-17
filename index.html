@@ -162,6 +162,21 @@
   .contact .lead{color:rgba(255,253,249,.92);margin:18px auto 34px}
   .contact .mail{display:block;margin-top:26px;font-family:var(--serif);font-size:1.6rem;color:var(--white);text-decoration:none;border-bottom:1px solid rgba(255,253,249,.4);width:max-content;margin-inline:auto}
 
+  /* Form */
+  .lead-form{max-width:620px;margin:0 auto;text-align:left;display:grid;gap:16px}
+  .lead-form .row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  .lead-form label{display:block;font-size:.74rem;letter-spacing:.2em;text-transform:uppercase;color:rgba(255,253,249,.85);margin-bottom:6px;font-weight:400}
+  .lead-form input,.lead-form select,.lead-form textarea{width:100%;font:inherit;font-size:1rem;font-weight:300;padding:13px 14px;border:1px solid rgba(255,253,249,.35);background:rgba(255,253,249,.96);color:var(--ink);border-radius:0}
+  .lead-form textarea{min-height:120px;resize:vertical}
+  .lead-form input:focus,.lead-form select:focus,.lead-form textarea:focus{outline:2px solid var(--sage);outline-offset:1px}
+  .lead-form .hp{position:absolute;left:-9999px;opacity:0;height:0;width:0}
+  .lead-form button{justify-self:start;margin-top:4px}
+  .lead-form button:disabled{opacity:.6;cursor:default}
+  .form-msg{min-height:1.4em;font-size:.98rem;color:var(--white)}
+  .form-msg.err{color:#ffd9c9}
+  .alt{margin-top:30px;color:rgba(255,253,249,.9);font-size:1rem}
+  .alt a{color:var(--white);border-bottom:1px solid rgba(255,253,249,.5);text-decoration:none}
+
   footer{background:var(--ink);color:rgba(255,253,249,.7);padding:44px 0;font-size:.82rem;letter-spacing:.04em}
   footer .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;align-items:flex-start}
   footer b{font-family:var(--serif);font-weight:500;letter-spacing:.14em;text-transform:uppercase;font-size:1.2rem;color:var(--white);display:block;margin-bottom:6px}
@@ -193,6 +208,7 @@
     .pillars,.steps{grid-template-columns:1fr}
     .gallery{grid-template-columns:1fr}
     .gallery .tile{aspect-ratio:auto}
+    .lead-form .row{grid-template-columns:1fr}
     body{font-size:16px}
   }
 </style>
@@ -214,7 +230,7 @@
       <a href="#how">How it works</a>
       <a href="#about">About</a>
       <a href="#faq">FAQ</a>
-      <a class="btn small" href="mailto:hello@homebasedmontessori.com?subject=Introductory%20call">Book an introductory call</a>
+      <a class="btn small" href="#contact">Book an introductory call</a>
     </nav>
   </div>
 </header>
@@ -228,7 +244,7 @@
       <h1>Montessori, right where your family lives.</h1>
       <p>Hands-on, in-home guidance that helps young children grow more capable and focused, and gives parents a few simple routines they can keep going.</p>
       <div class="actions">
-        <a class="btn light" href="mailto:hello@homebasedmontessori.com?subject=Introductory%20call">Book an introductory call</a>
+        <a class="btn light" href="#contact">Book an introductory call</a>
         <a class="btn ghost-light" href="#services">See the services</a>
       </div>
     </div>
@@ -283,7 +299,7 @@
             <li>One to three routines left in place for you to carry on</li>
           </ul>
           <p class="price">Pricing shared on an introductory call</p>
-          <a class="btn small" href="mailto:hello@homebasedmontessori.com?subject=Home%20Setup%20Consult">Ask about this</a>
+          <a class="btn small" href="#contact" data-service="Home Setup Consult">Ask about this</a>
         </article>
 
         <article class="card reveal">
@@ -299,7 +315,7 @@
             <li>A handoff summary for your child's next school</li>
           </ul>
           <p class="price">Pricing shared on an introductory call</p>
-          <a class="btn small" href="mailto:hello@homebasedmontessori.com?subject=Montessori%20Readiness%20Program">Ask about this</a>
+          <a class="btn small" href="#contact" data-service="Montessori Readiness Program">Ask about this</a>
         </article>
 
         <article class="card reveal">
@@ -314,7 +330,7 @@
             <li>Parents are on site and learning too</li>
           </ul>
           <p class="price">Pricing shared on an introductory call</p>
-          <a class="btn small" href="mailto:hello@homebasedmontessori.com?subject=Small-Group%20Home%20Playgroup">Ask about this</a>
+          <a class="btn small" href="#contact" data-service="Small-Group Home Playgroup">Ask about this</a>
         </article>
 
       </div>
@@ -339,7 +355,7 @@
         <div class="tile reveal">
           <h3>Start with what you have.</h3>
           <p>You don't need a classroom's worth of materials. Elisabeth begins with your home and brings in only what will truly help.</p>
-          <a class="btn small" href="mailto:hello@homebasedmontessori.com?subject=Introductory%20call">Book an introductory call</a>
+          <a class="btn small" href="#contact">Book an introductory call</a>
         </div>
       </div>
     </div>
@@ -395,7 +411,7 @@
           <li>Several years of classroom teaching experience</li>
           <li>Active Pennsylvania clearances, available on request</li>
         </ul>
-        <a class="btn" href="mailto:hello@homebasedmontessori.com?subject=Introductory%20call">Book an introductory call</a>
+        <a class="btn" href="#contact">Book an introductory call</a>
       </div>
     </div>
   </section>
@@ -445,9 +461,25 @@
     <div class="wrap">
       <p class="eyebrow">Get in touch</p>
       <h2>Let's talk about your family.</h2>
-      <p class="lead">Send a short note about your child and what you're hoping for, and we'll set up an introductory call.</p>
-      <a class="btn light" href="mailto:hello@homebasedmontessori.com?subject=Introductory%20call&amp;body=Hi%20Elisabeth%2C%0A%0AI%27d%20like%20to%20set%20up%20an%20introductory%20call.%0A%0AChild%27s%20age(s)%3A%0AWhat%20I%27m%20hoping%20for%3A%0ABest%20way%20to%20reach%20me%3A%0A">Book an introductory call</a>
-      <a class="mail" href="mailto:hello@homebasedmontessori.com">hello@homebasedmontessori.com</a>
+      <p class="lead">Leave your details and a short note, and Elisabeth will reach out to set up an introductory call.</p>
+      <form class="lead-form" id="lead-form" action="https://formsubmit.co/hello@homebasedmontessori.com" method="POST">
+        <input type="hidden" name="_subject" value="New introductory call request (website)">
+        <input type="hidden" name="_captcha" value="false">
+        <input type="hidden" name="_template" value="table">
+        <input class="hp" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <div class="row">
+          <div><label for="f-name">Name</label><input id="f-name" name="name" type="text" required autocomplete="name"></div>
+          <div><label for="f-interest">Interested in</label><select id="f-interest" name="interested_in"><option>Not sure yet</option><option>Home Setup Consult</option><option>Montessori Readiness Program</option><option>Small-Group Home Playgroup</option></select></div>
+        </div>
+        <div class="row">
+          <div><label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email"></div>
+          <div><label for="f-phone">Phone</label><input id="f-phone" name="phone" type="tel" autocomplete="tel"></div>
+        </div>
+        <div><label for="f-msg">A short note</label><textarea id="f-msg" name="message" placeholder="Your child's age(s) and what you're hoping for"></textarea></div>
+        <button class="btn light" type="submit">Request an introductory call</button>
+        <p class="form-msg" id="form-msg" role="status" aria-live="polite"></p>
+      </form>
+      <p class="alt">Or you can email us directly at <a href="mailto:hello@homebasedmontessori.com">hello@homebasedmontessori.com</a></p>
     </div>
   </section>
 
@@ -477,6 +509,22 @@
       els.forEach(function(el){io.observe(el)});
     } else { els.forEach(function(el){el.classList.add('in')}); }
   })();
+</script>
+<script>
+(function(){
+  var f=document.getElementById("lead-form"); if(!f) return;
+  var sel=document.getElementById("f-interest"), msg=document.getElementById("form-msg"), btn=f.querySelector("button[type=submit]");
+  document.querySelectorAll("[data-service]").forEach(function(a){a.addEventListener("click",function(){sel.value=a.getAttribute("data-service");});});
+  f.addEventListener("submit",function(e){
+    e.preventDefault();
+    if(!f.elements.email.value.trim() && !f.elements.phone.value.trim()){msg.className="form-msg err";msg.textContent="Please add an email or a phone number so we can reach you.";return;}
+    btn.disabled=true; btn.textContent="Sending..."; msg.className="form-msg"; msg.textContent="";
+    fetch("https://formsubmit.co/ajax/hello@homebasedmontessori.com",{method:"POST",headers:{"Accept":"application/json"},body:new FormData(f)})
+      .then(function(r){return r.json();})
+      .then(function(d){ if(d && (d.success===true||d.success==="true")){ f.reset(); btn.textContent="Request an introductory call"; btn.disabled=false; msg.textContent="Thank you! Elisabeth will be in touch soon."; } else { throw new Error("fail"); } })
+      .catch(function(){ btn.disabled=false; btn.textContent="Request an introductory call"; msg.className="form-msg err"; msg.textContent="Sorry, that did not send. Please email us directly at hello@homebasedmontessori.com."; });
+  });
+})();
 </script>
 </body>
 </html>
