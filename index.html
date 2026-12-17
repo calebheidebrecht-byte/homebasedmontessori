@@ -48,8 +48,8 @@
   .brand{text-decoration:none;display:flex;flex-direction:column;line-height:1}
   .brand b{font-family:var(--serif);font-weight:500;font-size:1.55rem;letter-spacing:.14em;text-transform:uppercase}
   .brand span{font-size:.64rem;letter-spacing:.34em;text-transform:uppercase;color:var(--taupe);margin-top:6px}
-  nav.main{display:flex;align-items:center;gap:2rem}
-  nav.main a{text-decoration:none;font-size:.82rem;letter-spacing:.16em;text-transform:uppercase;font-weight:400;color:var(--cocoa);transition:color .2s}
+  nav.main{display:flex;align-items:center;gap:1.8rem}
+  nav.main a{text-decoration:none;white-space:nowrap;font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;font-weight:400;color:var(--cocoa);transition:color .2s}
   nav.main a:hover{color:var(--sage)}
   nav.main a.btn,nav.main a.btn:hover{color:var(--white)}
   .menu-btn{display:none;background:none;border:0;cursor:pointer;padding:8px;color:var(--ink)}
@@ -190,6 +190,12 @@
   @media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
 
   /* Responsive */
+  @media (max-width:1040px){
+    .menu-btn{display:block}
+    nav.main{position:absolute;top:76px;left:0;right:0;background:var(--cream);flex-direction:column;align-items:stretch;gap:0;padding:8px 6% 22px;border-bottom:1px solid var(--stone);display:none}
+    nav.main.open{display:flex}
+    nav.main a{padding:15px 0;border-bottom:1px solid var(--sand)}
+  }
   @media (max-width:960px){
     .pillars,.steps{grid-template-columns:repeat(2,1fr)}
     .gallery{grid-template-columns:repeat(2,1fr)}
@@ -231,7 +237,7 @@
       <a href="#how">How it works</a>
       <a href="#about">About</a>
       <a href="#faq">FAQ</a>
-      <a class="btn small" href="#contact">Book an introductory call</a>
+      <a href="#contact">Contact</a>
     </nav>
   </div>
 </header>
@@ -474,8 +480,8 @@
           <div><label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email"></div>
           <div><label for="f-phone">Phone</label><input id="f-phone" name="phone" type="tel" autocomplete="tel"></div>
         </div>
-        <div><label for="f-msg">A short note</label><textarea id="f-msg" name="message" placeholder="Your child's age(s) and what you're hoping for"></textarea></div>
-        <button class="btn light" type="submit">Request an introductory call</button>
+        <div><label for="f-msg">A short note</label><textarea id="f-msg" name="message" placeholder="Tell us about yourself"></textarea></div>
+        <button class="btn light" type="submit">Submit</button>
         <p class="form-msg" id="form-msg" role="status" aria-live="polite"></p>
       </form>
       <p class="alt">Or you can email us directly at <a href="mailto:hello@homebasedmontessori.com">hello@homebasedmontessori.com</a></p>
@@ -520,8 +526,8 @@
     btn.disabled=true; btn.textContent="Sending..."; msg.className="form-msg"; msg.textContent="";
     fetch("https://formsubmit.co/ajax/hello@homebasedmontessori.com",{method:"POST",headers:{"Accept":"application/json"},body:new FormData(f)})
       .then(function(r){return r.json();})
-      .then(function(d){ if(d && (d.success===true||d.success==="true")){ f.reset(); btn.textContent="Request an introductory call"; btn.disabled=false; msg.textContent="Thank you! Elisabeth will be in touch soon."; } else { throw new Error("fail"); } })
-      .catch(function(){ btn.disabled=false; btn.textContent="Request an introductory call"; msg.className="form-msg err"; msg.textContent="Sorry, that did not send. Please email us directly at hello@homebasedmontessori.com."; });
+      .then(function(d){ if(d && (d.success===true||d.success==="true")){ f.reset(); btn.textContent="Submit"; btn.disabled=false; msg.textContent="Thank you! Elisabeth will be in touch soon."; } else { throw new Error("fail"); } })
+      .catch(function(){ btn.disabled=false; btn.textContent="Submit"; msg.className="form-msg err"; msg.textContent="Sorry, that did not send. Please email us directly at hello@homebasedmontessori.com."; });
   });
 })();
 </script>
