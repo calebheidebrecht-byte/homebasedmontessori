@@ -484,7 +484,7 @@
         </div>
         <div class="row">
           <div><label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email"></div>
-          <div><label for="f-phone">Phone</label><input id="f-phone" name="phone" type="tel" autocomplete="tel"></div>
+          <div><label for="f-phone">Phone</label><input id="f-phone" name="phone" type="tel" inputmode="tel" maxlength="20" autocomplete="tel"></div>
         </div>
         <div><label for="f-msg">A short note</label><textarea id="f-msg" name="message" placeholder="Tell us about yourself"></textarea></div>
         <button class="btn light" type="submit">Submit</button>
@@ -528,7 +528,10 @@
   document.querySelectorAll("[data-service]").forEach(function(a){a.addEventListener("click",function(){sel.value=a.getAttribute("data-service");});});
   f.addEventListener("submit",function(e){
     e.preventDefault();
-    if(!f.elements.email.value.trim() && !f.elements.phone.value.trim()){msg.className="form-msg err";msg.textContent="Please add an email or a phone number so we can reach you.";return;}
+    var em=f.elements.email.value.trim(), ph=f.elements.phone.value.trim();
+    if(!em && !ph){msg.className="form-msg err";msg.textContent="Please add an email or a phone number so we can reach you.";return;}
+    if(em && !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(em)){msg.className="form-msg err";msg.textContent="Please enter a valid email address.";return;}
+    if(ph && ph.replace(/\D/g,"").length!==10){msg.className="form-msg err";msg.textContent="Please enter a 10-digit phone number, including area code.";return;}
     btn.disabled=true; btn.textContent="Sending..."; msg.className="form-msg"; msg.textContent="";
     fetch("https://formsubmit.co/ajax/hello@homebasedmontessori.com",{method:"POST",headers:{"Accept":"application/json"},body:new FormData(f)})
       .then(function(r){return r.json();})
